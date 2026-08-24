@@ -1,0 +1,70 @@
+CSS DO INDEX
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-family: Arial, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo span {
+    color: #c83232;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c83232;
+}
+
+nav a.destaque {
+    padding: 12px 20px;
+    color: white;
+    background-color: #c83232;
+    border-radius: 8px;
+}
+
+nav a.destaque:hover {
+    color: white;
+    background-color: #a82525;
+}
+
+nav a.admin {
+    padding: 12px 19px;
+    color: #222;
+    background-color: transparent;
+    border: 1px solid #b8b8b8;
+    border-radius: 8px;
+}
+
+nav a.admin:hover {
+    color: #c83232;
+    border-color: #c83232;
+}

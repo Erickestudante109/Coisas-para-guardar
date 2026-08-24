@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login ADM - Canal de SOS</title>
+
+    <link rel="stylesheet" href="style.CSS">
+    <style>
+/* Área do administrador */
+.admin-container {
+    max-width: 450px;
+    padding: 35px;
+}
+
+.admin-container h2 {
+    text-align: center;
+}
+
+.admin-container > p {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Formulário de login */
+#form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#form-login label {
+    color: #333;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#form-login input {
+    width: 100%;
+    padding: 12px;
+
+    color: #222;
+    background-color: white;
+    border: 1px solid #b8b8b8;
+    border-radius: 8px;
+
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#form-login input::placeholder {
+    color: #999;
+}
+
+#form-login input:focus {
+    border-color: #c83232;
+    box-shadow: 0 0 0 3px rgba(200, 50, 50, 0.12);
+}
+
+/* Botão de entrada */
+#form-login .btn-admin {
+    margin-top: 10px;
+    padding: 12px;
+
+    color: white;
+    background-color: #c83232;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#form-login .btn-admin:hover {
+    background-color: #a82525;
+}
+
+/* Mensagem de erro */
+.alerta-erro {
+    margin-top: 20px;
+    padding: 12px;
+
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+
+    font-size: 14px;
+    text-align: center;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            Canal <span>SOS</span>
+        </div>
+
+        <nav>
+            <a href="Index.html">
+                Início
+            </a>
+
+            <a href="Denúncia.html" class="destaque">
+                Nova Manifestação
+            </a>
+
+            <a href="Denúncia.adm.html" class="admin">
+                Área do Administrador
+            </a>
+        </nav>
+    </header>
+
+    <main class="container admin-container">
+        <h2>Área do Administrador</h2>
+        <p>Acesso restrito para análise e gestão das manifestações.</p>
+
+        <form id="form-login">
+            <label for="email">E-mail corporativo:</label>
+            <input type="email" id="email" placeholder="adm@suaempresa.com.br" required>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+            <button type="submit" class="btn-admin">Entrar no Painel</button>
+        </form>
+
+        <!-- Mensagem de erro que ficará escondida inicialmente -->
+        <div id="mensagem-erro" class="escondido alerta-erro">
+            E-mail ou senha incorretos. Tente novamente.
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

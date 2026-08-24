@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canal Anônimo de SOS</title>
+    <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+    <header>
+    <div class="logo">
+        Canal <span>SOS</span>
+    </div>
+
+    <nav>
+    <a href="index.html">Início</a>
+    <a href="Denúncia.html" class="destaque"> Nova Manifestação</a>
+    <a href="Denúncia.adm.html" class="admin"> Área do Administrador</a>
+    </nav>
+
+</header>
+    <main class="container">
+        <h2>Nova Manifestação</h2>
+        <p>Este canal é 100% seguro e anônimo. Relate abaixo sua situação.</p>
+        
+        <form id="form-denuncia">
+            <label for="setor/depto">Informe o Setor/Depto onde ocorreu a denuncia:</label>
+            <select id="setor/depto" onchange="TrocaValor()">
+                <option value="BackOffice">BackOffice</option>
+                <option value="TI">TI</option>
+                <option value="RH">Recursos Humanos</option>
+                <option value="Financeiro">Financeiro</option>
+                <option value="Compras">Compras</option>
+                <option value="Canais">Canais</option>
+                <option value="Operacoes">Operações</option>
+                <option value="GestaoeCategoria">Gestão de Categoria</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Supervisores">Supervisores</option>
+                <option value="Gerencia">Gerência</option>
+                <option value="Lojas">Lojas</option>
+            </select>
+            
+            <div id="OpcoesJS"></div>
+            
+            <label for="motivo">Motivo da Denúncia:</label>
+            <select id="motivo">
+                <option value=null></option>
+                <option value="Denuncia">Denúncia</option>
+                <option value="Reclamacao">Reclamação</option>
+                <option value="Sugestao">Sugestão</option>
+            </select>
+            
+            <label for="titulo">Título breve:</label>
+            <input type="text" id="titulo" placeholder="Ex: Problema com segurança no setor X">
+            
+            <label for="descricao">Descrição detalhada:</label>
+            <textarea id="descricao" rows="5" placeholder="Descreva o que aconteceu..."></textarea>
+            
+            <button onclick="coletaDados()">Enviar Manifestação</button>
+        </form>
+        
+        <!-- Esta área ficará escondida até que o envio dê certo -->
+        <div id="area-sucesso" class="escondido">
+            <h3>Manifestação Recebida!</h3>
+            <p>Guarde o seu número de protocolo para acompanhar o status:</p>
+            <strong id="numero-protocolo"></strong>
+        </div>
+    </main>
+    <script src ="script.js"></script>
+</body>
+</html>
